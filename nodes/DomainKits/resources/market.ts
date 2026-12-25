@@ -45,7 +45,7 @@ export const marketDescription: INodeProperties[] = [
 				value: 'search',
 				action: 'Search marketplace domains',
 				description:
-					'Search domains listed for sale on marketplaces by keyword, or browse every listing under a gTLD',
+					'Search domains listed for sale on marketplaces by keyword, or browse every listing under a TLD, ccTLDs included',
 				routing: {
 					request: {
 						method: 'GET',

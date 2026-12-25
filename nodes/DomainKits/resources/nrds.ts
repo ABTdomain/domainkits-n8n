@@ -46,7 +46,7 @@ export const nrdDescription: INodeProperties[] = [
 				value: 'search',
 				action: 'Search newly registered domains',
 				description:
-					'Search newly registered domains by keyword, or browse every new registration under a gTLD. Reads the zone files, so a name appears once the zone publishes it and stays available for 60 days.',
+					'Search newly registered domains by keyword, or browse every new registration under a TLD, ccTLDs included. Covers the last 60 days.',
 				routing: {
 					request: {
 						method: 'GET',

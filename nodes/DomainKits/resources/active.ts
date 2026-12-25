@@ -43,7 +43,7 @@ export const activeDescription: INodeProperties[] = [
 				value: 'search',
 				action: 'Search active domains',
 				description:
-					'Search currently registered domains by keyword, or browse every active domain under a gTLD',
+					'Search currently registered domains by keyword, or browse every active domain under a TLD, ccTLDs included',
 				routing: {
 					request: {
 						method: 'GET',

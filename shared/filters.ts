@@ -13,12 +13,12 @@ export function searchModeProperty(show: ShowRule): INodeProperties {
 			{
 				name: 'By Keyword',
 				value: 'keyword',
-				description: 'Match a keyword across every indexed gTLD',
+				description: 'Match a keyword across every indexed TLD',
 			},
 			{
 				name: 'Browse a TLD',
 				value: 'tld',
-				description: 'List every domain under one gTLD',
+				description: 'List every domain under one TLD',
 			},
 		],
 		default: 'keyword',
@@ -48,7 +48,7 @@ export function tldProperty(show: ShowRule): INodeProperties {
 		default: 'com',
 		placeholder: 'com',
 		description:
-			'The gTLD to browse, without a leading dot. Comma-separated for several. Only gTLDs are indexed; ccTLDs are not supported.',
+			'The TLD to browse, without a leading dot. Comma-separated for several.',
 		displayOptions: { show },
 		routing: { request: { qs: { tld: '={{$value}}' } } },
 	};
@@ -198,7 +198,7 @@ export const tldFilter: INodeProperties = {
 	default: '',
 	placeholder: 'com',
 	description:
-		'Restrict keyword results to gTLDs, without a leading dot, comma-separated for several. Only gTLDs are indexed; a ccTLD such as de or io returns no results.',
+		'Restrict keyword results to these TLDs, without a leading dot, comma-separated for several',
 	routing: { request: { qs: { tld: '={{$value}}' } } },
 };
 

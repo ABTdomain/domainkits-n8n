@@ -268,7 +268,7 @@ export const lookupDescription: INodeProperties[] = [
 				type: 'string',
 				default: '',
 				placeholder: 'com',
-				description: 'Restrict results to one gTLD, without a leading dot',
+				description: 'Restrict results to one TLD, without a leading dot',
 				routing: { request: { qs: { tld: '={{$value}}' } } },
 			},
 		],
