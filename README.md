@@ -4,7 +4,7 @@ Query the [DomainKits](https://domainkits.com) domain data API from inside [n8n]
 
 This is the official node for the DomainKits API, published and maintained by the DomainKits team. DomainKits is built and operated by Lyalpha GmbH, with domain data and infrastructure provided by [ABTdomain](https://abtdomain.com), our domain intelligence and data aggregation platform. This repository is hosted under the ABTdomain GitHub organisation. Learn more about the relationship at [domainkits.com/about](https://domainkits.com/about).
 
-One API key, every capability as an n8n resource. Every parameter, response field and current limit is documented in the [API reference](https://domainkits.com/dev/api-docs) and the [OpenAPI spec](https://domainkits.com/dev/openapi.yaml). This README only lists what the node covers.
+One API key, every capability as an n8n resource. Every parameter, response field and current limit is documented in the [API reference](https://domainkits.com/dev/api-docs) and the [OpenAPI spec](https://domainkits.com/dev/openapi.yaml). This README lists what the node covers.
 
 **AI Agent ready**: the node is exposed as a tool, so an n8n AI Agent can call it directly and fill in the parameters itself.
 
